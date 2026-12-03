@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "total": 163,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
@@ -31,7 +31,7 @@
       "citations": 26,
       "google_scholar": 26,
       "openalex": 21,
-      "semantic_scholar": 17,
+      "semantic_scholar": 18,
       "doi": "https://doi.org/10.1109/wsese66602.2025.00008"
     },
     "a first look at the lifecycle of dl specific self admitted technical debt": {
@@ -95,7 +95,7 @@
       "citations": 9,
       "google_scholar": 9,
       "openalex": 7,
-      "semantic_scholar": 5,
+      "semantic_scholar": 6,
       "doi": "https://doi.org/10.1145/3777553"
     },
     "green architectural tactics in ml enabled systems an llm based repository mining study": {
