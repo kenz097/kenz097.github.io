@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "total": 163,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
@@ -79,7 +79,7 @@
       "citations": 9,
       "google_scholar": 9,
       "openalex": 6,
-      "semantic_scholar": 7,
+      "semantic_scholar": 8,
       "doi": "https://doi.org/10.1016/j.jss.2025.112471"
     },
     "teaching software engineering for artificial intelligence an experience report": {
