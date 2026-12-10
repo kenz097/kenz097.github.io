@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-10",
   "total": 163,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
@@ -14,7 +14,7 @@
       "title": "Classification and Challenges of Non-Functional Requirements in ML-Enabled Systems: A Systematic Literature Review",
       "citations": 41,
       "google_scholar": 41,
-      "openalex": 33,
+      "openalex": 35,
       "semantic_scholar": 19,
       "doi": "https://doi.org/10.1016/j.infsof.2025.107678"
     },
