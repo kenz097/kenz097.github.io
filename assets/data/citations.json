@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "total": 163,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
@@ -15,7 +15,7 @@
       "citations": 41,
       "google_scholar": 41,
       "openalex": 35,
-      "semantic_scholar": 19,
+      "semantic_scholar": 20,
       "doi": "https://doi.org/10.1016/j.infsof.2025.107678"
     },
     "do developers adopt green architectural tactics for ml enabled systems a mining software repository study": {
@@ -71,7 +71,7 @@
       "citations": 4,
       "google_scholar": 4,
       "openalex": 4,
-      "semantic_scholar": 2,
+      "semantic_scholar": 3,
       "doi": "https://doi.org/10.1145/3674805.3695393"
     },
     "into the ml universe an improved classification and characterization of machine learning projects": {
