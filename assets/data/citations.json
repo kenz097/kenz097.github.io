@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11",
-  "total": 163,
+  "updated": "2026-12-12",
+  "total": 165,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
       "title": "Accelerating 3D Scene Development for the Metaverse: Lessons from Photogrammetry and Manual Modeling",
-      "citations": 7,
+      "citations": 8,
       "google_scholar": 7,
-      "openalex": 7,
+      "openalex": 8,
       "semantic_scholar": 5,
       "doi": "https://doi.org/10.1109/imeta62882.2024.10808008"
     },
@@ -14,7 +14,7 @@
       "title": "Classification and Challenges of Non-Functional Requirements in ML-Enabled Systems: A Systematic Literature Review",
       "citations": 41,
       "google_scholar": 41,
-      "openalex": 35,
+      "openalex": 36,
       "semantic_scholar": 20,
       "doi": "https://doi.org/10.1016/j.infsof.2025.107678"
     },
@@ -22,7 +22,7 @@
       "title": "Do Developers Adopt Green Architectural Tactics for ML-Enabled Systems? A Mining Software Repository Study",
       "citations": 18,
       "google_scholar": 18,
-      "openalex": 14,
+      "openalex": 15,
       "semantic_scholar": 14,
       "doi": "https://doi.org/10.1109/icse-seis66351.2025.00019"
     },
@@ -30,7 +30,7 @@
       "title": "A Framework for Using LLMs for Repository Mining Studies in Empirical Software Engineering",
       "citations": 26,
       "google_scholar": 26,
-      "openalex": 21,
+      "openalex": 22,
       "semantic_scholar": 18,
       "doi": "https://doi.org/10.1109/wsese66602.2025.00008"
     },
@@ -54,7 +54,7 @@
       "title": "Using Large Language Models to Support Software Engineering Documentation in Waterfall Life Cycles: Are We There Yet?",
       "citations": 13,
       "google_scholar": 13,
-      "openalex": 1,
+      "openalex": 2,
       "semantic_scholar": 7,
       "doi": null
     },
@@ -62,15 +62,15 @@
       "title": "QualAI: Continuous Quality Improvement of AI-based Systems",
       "citations": 1,
       "google_scholar": 1,
-      "openalex": 0,
+      "openalex": 1,
       "semantic_scholar": 1,
       "doi": null
     },
     "continuous quality improvement of ai based systems the qualai project": {
       "title": "Continuous Quality Improvement of AI-based Systems: the QualAI Project",
-      "citations": 4,
+      "citations": 5,
       "google_scholar": 4,
-      "openalex": 4,
+      "openalex": 5,
       "semantic_scholar": 3,
       "doi": "https://doi.org/10.1145/3674805.3695393"
     },
