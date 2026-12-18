@@ -171,9 +171,23 @@
       "journal": "Artificial Intelligence Review",
       "publisher": "Springer",
       "badge": "1"
+    },
+    {
+      "journal": "Discover Computing",
+      "publisher": "Springer",
+      "badge": "1"
     }
   ],
   "organizing_committee": [
+    {
+      "role": "Co-Chair",
+      "event": "22nd International Workshop on Empirical Prompt, Context, and Harness Engineering for Software Engineering (Prompt-SE 2027)",
+      "venue_short": "Prompt-SE @ EASE 2027",
+      "date": "June 2027",
+      "year": 2027,
+      "location": "Hanoi, Vietnam",
+      "link": "https://conf.researchr.org/home/ease-2026/prompt-se-2026"
+    },
     {
       "role": "Scientific Board Member",
       "event": "2nd International Conference on Software Lifecycle using Digital and Artificial Intelligence Paradigms (FSOFT 2027)",
