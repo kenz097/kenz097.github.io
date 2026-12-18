@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12",
-  "total": 165,
+  "updated": "2026-12-18",
+  "total": 166,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
       "title": "Accelerating 3D Scene Development for the Metaverse: Lessons from Photogrammetry and Manual Modeling",
-      "citations": 8,
+      "citations": 9,
       "google_scholar": 7,
-      "openalex": 8,
+      "openalex": 9,
       "semantic_scholar": 5,
       "doi": "https://doi.org/10.1109/imeta62882.2024.10808008"
     },
@@ -46,8 +46,8 @@
       "title": "Examining the Impact of Bias Mitigation Algorithms on the Sustainability of ML-enabled Systems: A Benchmark Study",
       "citations": 17,
       "google_scholar": 17,
-      "openalex": 10,
-      "semantic_scholar": 9,
+      "openalex": 11,
+      "semantic_scholar": 10,
       "doi": "https://doi.org/10.1016/j.jss.2025.112458"
     },
     "using large language models to support software engineering documentation in waterfall life cycles are we there yet": {
@@ -55,7 +55,7 @@
       "citations": 13,
       "google_scholar": 13,
       "openalex": 2,
-      "semantic_scholar": 7,
+      "semantic_scholar": 8,
       "doi": null
     },
     "qualai continuous quality improvement of ai based systems": {
