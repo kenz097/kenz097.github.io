@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "total": 166,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
@@ -14,7 +14,7 @@
       "title": "Classification and Challenges of Non-Functional Requirements in ML-Enabled Systems: A Systematic Literature Review",
       "citations": 41,
       "google_scholar": 41,
-      "openalex": 36,
+      "openalex": 38,
       "semantic_scholar": 20,
       "doi": "https://doi.org/10.1016/j.infsof.2025.107678"
     },
@@ -30,7 +30,7 @@
       "title": "A Framework for Using LLMs for Repository Mining Studies in Empirical Software Engineering",
       "citations": 26,
       "google_scholar": 26,
-      "openalex": 22,
+      "openalex": 23,
       "semantic_scholar": 18,
       "doi": "https://doi.org/10.1109/wsese66602.2025.00008"
     },
