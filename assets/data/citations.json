@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "total": 166,
+  "updated": "2026-12-21",
+  "total": 167,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
       "title": "Accelerating 3D Scene Development for the Metaverse: Lessons from Photogrammetry and Manual Modeling",
@@ -14,7 +14,7 @@
       "title": "Classification and Challenges of Non-Functional Requirements in ML-Enabled Systems: A Systematic Literature Review",
       "citations": 41,
       "google_scholar": 41,
-      "openalex": 38,
+      "openalex": 39,
       "semantic_scholar": 20,
       "doi": "https://doi.org/10.1016/j.infsof.2025.107678"
     },
@@ -84,9 +84,9 @@
     },
     "teaching software engineering for artificial intelligence an experience report": {
       "title": "Teaching Software Engineering for Artificial Intelligence: An Experience Report",
-      "citations": 2,
+      "citations": 3,
       "google_scholar": 2,
-      "openalex": 2,
+      "openalex": 3,
       "semantic_scholar": 2,
       "doi": "https://doi.org/10.1007/978-3-032-04207-1_15"
     },
