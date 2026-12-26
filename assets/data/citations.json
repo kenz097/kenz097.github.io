@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "total": 167,
   "papers": {
     "accelerating 3d scene development for the metaverse lessons from photogrammetry and manual modeling": {
@@ -94,8 +94,8 @@
       "title": "Sustainability of Machine Learning-Enabled Systems: The Machine Learning Practitioner’s Perspective",
       "citations": 9,
       "google_scholar": 9,
-      "openalex": 8,
-      "semantic_scholar": 6,
+      "openalex": 9,
+      "semantic_scholar": 7,
       "doi": "https://doi.org/10.1145/3777553"
     },
     "green architectural tactics in ml enabled systems an llm based repository mining study": {
